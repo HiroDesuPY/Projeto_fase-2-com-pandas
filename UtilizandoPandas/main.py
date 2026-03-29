@@ -1,4 +1,4 @@
-from UtilizandoPandas.ulitilitario import funções as m
+from ulitilitario import funções as m
 import pandas as pd
 from datetime import datetime
 import matplotlib.pyplot as plt
